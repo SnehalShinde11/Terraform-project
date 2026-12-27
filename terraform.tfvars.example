@@ -1,0 +1,4 @@
+aws_region  = "ap-south-1"
+project_name = "devops-platform"
+# Replace with your public IP /32 before applying.
+ssh_cidr = "203.0.113.10/32"
